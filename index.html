@@ -1,46 +1,42 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#101317">
-<meta name="referrer" content="no-referrer">
-<title>TikTakTV</title>
-<link rel="stylesheet" href="style.css">
-<script defer src="hls.min.js"></script>
-<script defer src="player.js"></script>
-</head>
-<body>
-<header><a href="./" class="brand"><span aria-hidden="true">▶</span> TikTakTV</a><a href="https://github.com/zachgus33/TikTakTV-Android">Android TV</a></header>
-<main>
-<section class="watch" aria-labelledby="now">
-<h1 id="now">Watch live TV</h1>
-<video id="video" controls playsinline preload="none" aria-label="Stream player"></video>
-<p id="status" role="status">Open a stream or import an M3U playlist to start watching.</p>
-<dl id="schedule" hidden>
-<dt>Now</dt><dd id="currentProgram"></dd>
-<dt>Next</dt><dd id="nextProgram"></dd>
-</dl>
-</section>
-<section class="channels" aria-labelledby="channels">
-<h2 id="channels">Channels</h2>
-<label for="search">Search channels</label>
-<input id="search" type="search" placeholder="Channel name or group" disabled>
-<p id="channelCount" role="status">No playlist loaded</p>
-<ul id="channelList"></ul>
-</section>
-<section class="sources" aria-labelledby="sources">
-<h2 id="sources">Add a source</h2>
-<form id="sourceForm">
-<label for="sourceUrl">Stream or playlist URL</label>
-<div class="inputRow"><input id="sourceUrl" type="url" placeholder="https://…" required><button>Open URL</button></div>
-</form>
-<label for="playlist">Import an M3U file</label>
-<input id="playlist" type="file" accept=".m3u,.m3u8,audio/x-mpegurl,application/vnd.apple.mpegurl">
-<label for="guide">Import an XMLTV guide</label>
-<input id="guide" type="file" accept=".xml,.xmltv,application/xml,text/xml">
-<p id="guideStatus" role="status" hidden></p>
-</section>
-</main>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0d0d0f" />
+    <meta
+      name="description"
+      content="Movies, series, and live television in one polished experience."
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' https://www.youtube.com https://storage.ko-fi.com; style-src 'self' 'unsafe-inline' https://storage.ko-fi.com https://fonts.googleapis.com; img-src 'self' https: data: blob:; connect-src 'self' https: http:; media-src 'self' https: blob:; frame-src https://www.youtube.com https://www.youtube-nocookie.com https://ko-fi.com; worker-src 'self' blob:; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'none'"
+    />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <title>TikTak TV</title>
+    <script type="module" crossorigin src="./assets/index-HprMBU3S.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/react-vendor-B_cn7Ylg.js">
+    <link rel="modulepreload" crossorigin href="./assets/supabase-vendor-rxlGuHhW.js">
+    <link rel="modulepreload" crossorigin href="./assets/icons-vendor-CUOmDNcq.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-BYgNTEAS.css">
+  <link rel="manifest" href="./manifest.webmanifest"></head>
+  <body>
+    <div id="root">
+      <main
+        style="min-height:100vh;display:grid;place-items:center;background:#0d0d0f;color:#f7f5fb;font:600 18px system-ui,sans-serif"
+      >
+        Loading TikTak TV&hellip;
+      </main>
+    </div>
+  </body>
 </html>
